@@ -1,0 +1,1 @@
+AI agents are the only workers who call a job done at 40%, then write 500 lines of code to finish a five-line task — and charge you for the extra 495.
